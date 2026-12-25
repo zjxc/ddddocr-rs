@@ -1,0 +1,30 @@
+[package]
+name = "ddddocr-rs"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.81"
+description = "Rust port of ddddocr (OCR, YOLOX detection, slide captcha matching, and local HTTP API)"
+license = "MIT"
+
+[lib]
+name = "ddddocr_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ddddocr-rs"
+path = "src/main.rs"
+
+[dependencies]
+base64 = "0.22"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "bmp", "webp", "tiff"] }
+ort = { version = "=2.0.0-rc.10", default-features = false, features = ["std", "load-dynamic"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+tiny_http = "0.12"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

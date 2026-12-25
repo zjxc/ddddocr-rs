@@ -1,0 +1,8 @@
+/target/
+/models/*.onnx
+/models/*.json
+/models/*.dll
+/models/*.part
+/.idea/
+Cargo.lock
+.DS_Store
