@@ -74,7 +74,7 @@ mod win_app {
     use ddddocr_rs::{CharsetRange, DdddOcr, DdddOcrConfig, OcrOptions};
 
     const CLASS_NAME: &str = "DdddOcrRsMainWindow";
-    const WINDOW_TITLE: &str = "纪念币验证码识别助手";
+    const WINDOW_TITLE: &str = "识码助手";
     const MUTEX_NAME: &str = r"Local\DdddOcrRsGuiSingleInstance";
     const AUTOSTART_REG_PATH: &str = r"Software\Microsoft\Windows\CurrentVersion\Run";
     const AUTOSTART_VALUE_NAME: &str = "DdddOcrRsHelper";

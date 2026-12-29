@@ -68,7 +68,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\download_models.ps1
 powershell -ExecutionPolicy Bypass -File .\scripts\package_portable.ps1
 ```
 
-将 `dist/纪念币识码助手-Windows-x64.zip` 发给使用者。解压后双击 `纪念币识码助手.exe`，可查看服务状态并测试本地图片。点击“隐藏到托盘”或关闭窗口可在后台继续运行。点击托盘图标恢复窗口，右键图标可退出。
+将 `dist/识码助手-Windows-x64.zip` 发给使用者。解压后双击 `识码助手.exe`，可查看服务状态并测试本地图片。点击“隐藏到托盘”或关闭窗口可在后台继续运行。点击托盘图标恢复窗口，右键图标可退出。
 
 打包脚本默认从当前 Windows 系统目录收集 x64 C/C++ 运行库，也可用 `-VcRuntimeDir` 指定 Visual Studio 的可再分发 DLL 目录。如需提供 Beta 模型，下载时加 `-All`，打包时加 `-IncludeBeta`。
 
